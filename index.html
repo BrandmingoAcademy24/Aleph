@@ -1,0 +1,1691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleph India - Live Site Draft</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Link External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- TOP INFO HEADER BAR -->
+    <section class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <span>info@yourcompany.com</span>
+                </div>
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>+91 12345 67890</span>
+                </div>
+                <div class="info-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Noida, Uttar Pradesh, India</span>
+                </div>
+            </div>
+            <div class="top-bar-right">
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">X</a>
+                    <a href="#" aria-label="LinkedIn">LN</a>
+                </div>
+                <a href="#" class="client-login">
+                    <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    <span>Client Login</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN NAVBAR -->
+    <header class="main-navbar">
+        <div class="container nav-container">
+            <div class="brand-logo-area">
+                <a href="#" class="brand-logo-placeholder">
+                    <img class="brand-logo-img" src="https://alephindia.in/images/logo_new.webp" alt="Aleph India Logo">
+                    <!-- <div class="brand-text-wrapper">
+                        <span class="brand-name">Aleph INDIA</span>
+                        <span class="brand-subtext">Quality Council</span>
+                    </div> -->
+                </a>
+            </div>
+
+            <nav class="nav-links-wrapper">
+                <div class="nav-item"><a href="#" class="nav-item-link active">Home</a></div>
+                
+                <!-- Services Menu Dropdown -->
+                <div class="nav-item nav-item-dropdown">
+                    <a href="#" class="nav-item-link">
+                        <span>Services</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+                    </a>
+
+                    <!-- Mega Dropdown Grid -->
+                    <div class="mega-dropdown-panel">
+                        <div class="mega-dropdown-grid">
+                            <div class="mega-tabs-sidebar">
+                                <span class="sidebar-title">Our Services</span>
+                                <button class="tab-nav-btn active-tab" data-target="licence-certification">
+                                    <div class="tab-nav-btn-content">
+                                        <div class="icon-box"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                                        <span>Licence & Certification</span>
+                                    </div>
+                                    <svg class="chevron-right-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                                </button>
+                                <button class="tab-nav-btn" data-target="registration">
+                                    <div class="tab-nav-btn-content">
+                                        <div class="icon-box"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg></div>
+                                        <span>Registration</span>
+                                    </div>
+                                    <svg class="chevron-right-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                                </button>
+                                <button class="tab-nav-btn" data-target="auxiliary">
+                                    <div class="tab-nav-btn-content">
+                                        <div class="icon-box"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+                                        <span>Auxiliary</span>
+                                    </div>
+                                    <svg class="chevron-right-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+                                </button>
+                            </div>
+
+                            <div class="mega-content-display-area">
+                                <!-- PANEL 1: LICENCE & CERTIFICATION -->
+                                <div class="tab-content-pane active-pane" id="licence-certification">
+                                    <div class="service-column-block">
+                                        <div class="column-header-banner"><span>Licence & Certification</span></div>
+                                        <div class="sublinks-list-group">
+                                            <a href="#" class="sublink-item"><svg class="bullet-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="9 18 15 12 9 6"/></svg>BIS (ISI MARK) FOR FOREIGN MANUFACTURERS</a>
+                                            <a href="#" class="sublink-item"><svg class="bullet-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="9 18 15 12 9 6"/></svg>DOMESTIC PRODUCT CERTIFICATION</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- PANEL 2: REGISTRATION -->
+                                <div class="tab-content-pane" id="registration">
+                                    <div class="service-column-block">
+                                        <div class="column-header-banner"><span>Electronics & IT</span></div>
+                                        <div class="sublinks-list-group">
+                                            <a href="#" class="sublink-item"><svg class="bullet-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="9 18 15 12 9 6"/></svg>BIS (CRS) REGISTRATION</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- PANEL 3: AUXILIARY -->
+                                <div class="tab-content-pane" id="auxiliary">
+                                    <div class="service-column-block">
+                                        <div class="column-header-banner"><span>Corporate & Training</span></div>
+                                        <div class="sublinks-list-group">
+                                            <a href="#" class="sublink-item"><svg class="bullet-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="9 18 15 12 9 6"/></svg>STANDARDIZATION DIVISION</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="nav-item"><a href="#" class="nav-item-link">About Us</a></div>
+                <div class="nav-item"><a href="#" class="nav-item-link">Case Studies</a></div>
+                <div class="nav-item"><a href="#" class="nav-item-link">Contact Us</a></div>
+            </nav>
+
+            <div class="nav-right-actions">
+                <button class="search-trigger-btn" aria-label="Search">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </button>
+                <button class="quote-cta-btn open-modal-trigger-btn">Get a Quote</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN BODY DRAFTS CONTAINER -->
+    <section class="hero-section">
+    <div class="container">
+        <div class="hero-grid">
+            
+            <div class="hero-left-content">
+                <span class="strategy-tagline">Strategy. Solutions. Success.</span>
+                <h1 class="hero-title">Empowering Businesses.<br>Delivering <span>Excellence.</span></h1>
+                <p class="hero-description">Aleph India is a management consulting firm delivering strategic solutions that drive growth, efficiency, and measurable impact.</p>
+                
+                <div class="key-pillars-row">
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box">
+                            <i class="ri-shield-check-line"></i>
+                        </div>
+                        <div class="pillar-text">
+                            <h3>End-to-end regulatory expertise</h3>
+                            <p>Comprehensive knowledge across BIS, QCO, EPR, TEC, WPC & more.</p>
+                        </div>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box">
+                            <i class="ri-user-star-line"></i>
+                        </div>
+                        <div class="pillar-text">
+                            <h3>Certified consultants</h3>
+                            <p>Experienced professionals with domain-specific certifications.</p>
+                        </div>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon-box">
+                            <i class="ri-time-line"></i>
+                        </div>
+                        <div class="pillar-text">
+                            <h3>Faster approval timelines</h3>
+                            <p>Streamlined processes that save time and accelerate results.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-action-buttons">
+                    <button class="btn-filled open-modal-trigger-btn">
+                        <span>Get Free Consultation</span>
+                        <i class="ri-arrow-right-line"></i>
+                    </button>
+                    <button class="btn-outline">
+                        <span>Explore Services</span>
+                        <i class="ri-arrow-right-line"></i>
+                    </button>
+                </div>
+
+                <div class="metrics-counter-bar">
+                    <div class="metric-block">
+                        <div class="metric-icon"><i class="ri-calendar-event-line"></i></div>
+                        <div class="metric-info"><h4>25+</h4><p>Years of Excellence</p></div>
+                    </div>
+                    <div class="metric-block">
+                        <div class="metric-icon"><i class="ri-verified-badge-line"></i></div>
+                        <div class="metric-info"><h4>5000+</h4><p>Certifications Delivered</p></div>
+                    </div>
+                    <div class="metric-block">
+                        <div class="metric-icon"><i class="ri-team-line"></i></div>
+                        <div class="metric-info"><h4>1000+</h4><p>Clients Across India</p></div>
+                    </div>
+                    <div class="metric-block">
+                        <div class="metric-icon"><i class="ri-global-line"></i></div>
+                        <div class="metric-info"><h4>PAN India</h4><p>Service Coverage</p></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right-card-form">
+                <div class="embedded-form-card">
+                    <h2 class="form-header-title">Get Expert Assistance</h2>
+                    <div class="form-header-accent-line"></div>
+                    
+                    <form action="#" method="POST" onsubmit="event.preventDefault();">
+                        <div class="input-group-row">
+                            <div class="input-icon-left"><i class="ri-user-3-line"></i></div>
+                            <input type="text" class="form-control-input" placeholder="Full Name *" required>
+                        </div>
+                        <div class="input-group-row">
+                            <div class="input-icon-left"><i class="ri-phone-line"></i></div>
+                            <input type="tel" class="form-control-input" placeholder="Mobile Number * (+91 prefix)" required>
+                        </div>
+                        <div class="input-group-row">
+                            <div class="input-icon-left"><i class="ri-mail-line"></i></div>
+                            <select class="form-control-input" required>
+                                <option value="" disabled selected>Service Interest * (BIS / QCO / EPR / TEC / WPC...)</option>
+                                <option value="bis">BIS Certification</option>
+                                <option value="qco">QCO Compliance</option>
+                                <option value="epr">EPR Registration</option>
+                            </select>
+                        </div>
+                        <div class="input-group-row">
+                            <textarea class="form-control-input" placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit-form">
+                            <span>Get Free Consultation</span> <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </form>
+
+                    <div class="security-assurance-notice">
+                        <i class="ri-lock-line"></i>
+                        <span>Your information is secure and confidential.</span>
+                    </div>
+                    <div class="confidentiality-alert-bar">
+                        <i class="ri-checkbox-circle-line"></i>
+                        <span>Privacy / confidentiality note</span>
+                    </div>
+
+                    <div class="badges-outer-section">
+                        <span class="badges-section-label">Compliance badges</span>
+                        <div class="badges-flex-grid">
+                            <div class="badge-icon-item">
+                                <div class="badge-visual-wrapper"><i class="ri-award-line"></i></div>
+                                <span>BIS</span>
+                            </div>
+                            <div class="badge-icon-item">
+                                <div class="badge-visual-wrapper"><i class="ri-shield-star-line"></i></div>
+                                <span>QCO</span>
+                            </div>
+                            <div class="badge-icon-item">
+                                <div class="badge-visual-wrapper"><i class="ri-error-warning-line"></i></div>
+                                <span>WPC</span>
+                            </div>
+                            <div class="badge-icon-item">
+                                <div class="badge-visual-wrapper"><i class="ri-error-warning-line"></i></div>
+                                <span>TEC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <!-- GLOBAL MODAL POPUP CONTAINER -->
+    <div class="modal-overlay" id="consultationModal">
+        <div class="modal-container-box">
+            <button class="modal-close-trigger" id="closeModalBtn" aria-label="Close window">✕</button>
+            <h2 class="form-header-title">Get Expert Assistance</h2>
+            <div class="form-header-accent-line"></div>
+            
+            <form action="#" method="POST" onsubmit="event.preventDefault();">
+                <div class="input-group-row">
+                    <div class="input-icon-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="7" r="4"/></svg></div>
+                    <input type="text" class="form-control-input" placeholder="Full Name *" required>
+                </div>
+                <div class="input-group-row">
+                    <div class="input-icon-left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07"/></svg></div>
+                    <input type="tel" class="form-control-input" placeholder="Mobile Number *" required>
+                </div>
+                <div class="input-group-row">
+                    <textarea class="form-control-input" placeholder="Tell us about your requirements..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit-form">Get Free Consultation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- UPDATES AND EVENTS DASHBOARD SECTION -->
+<section class="dashboard-updates-section">
+    <div class="container">
+        <div class="dashboard-dual-grid">
+            
+            <!-- LEFT PANEL: REGULATORY UPDATES CARD -->
+            <div class="dashboard-card-wrapper">
+                <div class="dashboard-card-header">
+                    <div class="header-title-block">
+                        <div class="header-icon-circle notify-badge-active">
+                            <i class="ri-notification-3-line"></i>
+                        </div>
+                        <h3>Latest Regulatory Updates</h3>
+                    </div>
+                    <a href="#" class="view-all-link">View All <i class="ri-arrow-right-s-line"></i></a>
+                </div>
+                
+                <div class="dashboard-card-body">
+                    <div class="inner-cards-slider-row">
+                        <!-- Update Item 1 -->
+                        <div class="update-item-node">
+                            <div class="node-top-meta">
+                                <span class="tag-badge-new">NEW</span>
+                                <i class="ri-file-text-line node-type-icon"></i>
+                            </div>
+                            <h4 class="node-main-title">BIS Quality Control Order for Hand Tools (Pipe Wrenches – General Purpose)</h4>
+                            <div class="node-date-stamp">
+                                <i class="ri-calendar-line"></i> <span>10 Jun 2026</span>
+                            </div>
+                        </div>
+                        <!-- Update Item 2 -->
+                        <div class="update-item-node">
+                            <div class="node-top-meta">
+                                <span class="tag-badge-new">NEW</span>
+                                <i class="ri-file-text-line node-type-icon"></i>
+                            </div>
+                            <h4 class="node-main-title">BIS Quality Control Order for Hand Tools (Pipe Wrenches – Heavy Duty)</h4>
+                            <div class="node-date-stamp">
+                                <i class="ri-calendar-line"></i> <span>08 Jul 2026</span>
+                            </div>
+                        </div>
+                        <!-- Update Item 3 -->
+                        <div class="update-item-node">
+                            <div class="node-top-meta">
+                                <span class="tag-badge-new">NEW</span>
+                                <i class="ri-file-text-line node-type-icon"></i>
+                            </div>
+                            <h4 class="node-main-title">BIS Quality Control Order for Hand Tools (Open End Spanners)</h4>
+                            <div class="node-date-stamp">
+                                <i class="ri-calendar-line"></i> <span>05 Aug 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slider Pagination Dots -->
+                    <div class="slider-dots-indicator">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT PANEL: UPCOMING INDUSTRY EVENTS CARD -->
+            <div class="dashboard-card-wrapper">
+                <div class="dashboard-card-header">
+                    <div class="header-title-block">
+                        <div class="header-icon-circle">
+                            <i class="ri-calendar-todo-line"></i>
+                        </div>
+                        <h3>Upcoming Industry Events</h3>
+                    </div>
+                    <a href="#" class="view-all-link">View All <i class="ri-arrow-right-s-line"></i></a>
+                </div>
+                
+                <div class="dashboard-card-body">
+                    <div class="inner-cards-slider-row">
+                        <!-- Event Item 1 -->
+                        <div class="update-item-node linked-action-node">
+                            <div class="node-top-meta">
+                                <span class="tag-badge-new">NEW</span>
+                                <i class="ri-arrow-right-s-line node-action-arrow"></i>
+                            </div>
+                            <h4 class="node-main-title">India International Paper Expo (India Paper Expo)</h4>
+                            <div class="node-location-meta">
+                                <div class="node-date-stamp"><i class="ri-calendar-line"></i> <span>24 Jul 2026</span></div>
+                                <div class="node-geo-stamp"><i class="ri-map-pin-line"></i> <span>New Delhi, India</span></div>
+                            </div>
+                        </div>
+                        <!-- Event Item 2 -->
+                        <div class="update-item-node linked-action-node">
+                            <div class="node-top-meta">
+                                <span class="tag-badge-new">NEW</span>
+                                <i class="ri-arrow-right-s-line node-action-arrow"></i>
+                            </div>
+                            <h4 class="node-main-title">ALUMINIUM China</h4>
+                            <div class="node-location-meta">
+                                <div class="node-date-stamp"><i class="ri-calendar-line"></i> <span>08 Jul 2026</span></div>
+                                <div class="node-geo-stamp"><i class="ri-map-pin-line"></i> <span>Shanghai, China</span></div>
+                            </div>
+                        </div>
+                        <!-- Event Item 3 -->
+                        <div class="update-item-node linked-action-node">
+                            <div class="node-top-meta">
+                                <span class="tag-badge-new">NEW</span>
+                                <i class="ri-arrow-right-s-line node-action-arrow"></i>
+                            </div>
+                            <h4 class="node-main-title">India Corr Expo</h4>
+                            <div class="node-location-meta">
+                                <div class="node-date-stamp"><i class="ri-calendar-line"></i> <span>16 Sep 2026</span></div>
+                                <div class="node-geo-stamp"><i class="ri-map-pin-line"></i> <span>Mumbai, India</span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slider Pagination Dots -->
+                    <div class="slider-dots-indicator">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section class="founders-section">
+    <div class="container">
+        <div class="founders-grid">
+            
+            <div class="founder-image-area">
+                <div class="founder-card-frame">
+                    <img src="https://alephindia.in/images/bk-sinha.webp" alt="Mr. Binod Kumar Sinha" class="founder-img">
+                    <div class="founder-info-overlay">
+                        <h4 class="founder-name">Mr. Binod Kumar Sinha</h4>
+                        <p class="founder-role">Director – Global Operations</p>
+                        <p class="founder-credentials">Former Dy. Director General, Bureau of Indian Standards</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="founder-content-area">
+                <div class="section-badge-row">
+                    <span class="badge-line"></span>
+                    <span class="section-tag-label">A MESSAGE FROM OUR FOUNDERS</span>
+                </div>
+                
+                <h2 class="quote-heading">
+                    “Compliance is not a hurdle — it is the <span class="highlight-text">foundation of trust</span> between a brand and its market.”
+                </h2>
+                
+                <p class="quote-description">
+                    For over fifteen years we have stood beside manufacturers as they navigate India’s evolving regulatory landscape. Drawing on decades inside the Bureau of Indian Standards, our mission is simple: make certification clear, fast and dependable — so our clients can focus on building great products.
+                </p>
+
+                <div class="founder-metrics-row">
+                    <div class="f-metric-block">
+                        <span class="f-metric-number">15+</span>
+                        <span class="f-metric-label">Years of Expertise</span>
+                    </div>
+                    <div class="f-metric-block">
+                        <span class="f-metric-number">25+</span>
+                        <span class="f-metric-label">Countries Served</span>
+                    </div>
+                    <div class="f-metric-block">
+                        <span class="f-metric-number">One</span>
+                        <span class="f-metric-label">Global Standard</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS SHOWCASE SECTION -->
+<section class="achievements-section">
+    <div class="container">
+        
+        <!-- Section Header Typography -->
+        <div class="section-title-wrapper text-center">
+            <h2 class="achievements-main-heading">OUR <span class="blue-highlight">ACHIEVEMENTS</span></h2>
+            <div class="title-accent-dots">
+                <span class="center-dot"></span>
+            </div>
+            <p class="achievements-sub-heading">Recognitions that reflect our commitment to excellence.</p>
+        </div>
+
+        <!-- Slider Main Track Frame Layout -->
+        <div class="slider-outer-container">
+            
+            <!-- Navigation Arrow Left -->
+            <button class="slider-nav-arrow arrow-left" aria-label="Previous Certificate">
+                <i class="ri-arrow-left-s-line"></i>
+            </button>
+
+            <!-- Certificates Display Grid -->
+            <div class="certificates-grid-track">
+                
+                <!-- Certificate Card 1 -->
+                <div class="certificate-card-shell">
+                    <div class="certificate-inner-frame">
+                        <!-- Standard placeholder layout structure - replace with your verified document scans -->
+                        <div class="mock-cert-header blue-accent-border">
+                            <span class="cert-meta-tag font-bold">PCCi</span>
+                        </div>
+                        <div class="mock-cert-body">
+                            <h5>ASSOCIATE MEMBERSHIP CERTIFICATE</h5>
+                            <span class="cert-divider-txt">THIS IS TO CERTIFY THAT</span>
+                            <p class="company-cert-name">AJIN ENGINEERING & TESTING CENTRE PVT LTD</p>
+                            <p class="cert-detail-p">is an Associate Member of PHD Chamber of Commerce and Industry.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 2 -->
+                <div class="certificate-card-shell">
+                    <div class="certificate-inner-frame ornamental-border">
+                        <div class="mock-cert-header">
+                            <span class="cert-meta-tag font-bold">CII</span>
+                        </div>
+                        <div class="mock-cert-body">
+                            <h5>Membership Certificate</h5>
+                            <span class="cert-divider-txt">THIS IS TO CERTIFY THAT</span>
+                            <p class="company-cert-name">AJIN ENGINEERING & TESTING CENTRE PVT LTD</p>
+                            <p class="cert-detail-p">is a member of CII for the financial year 2024-25 valid up to 30 April 2025.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 3 -->
+                <div class="certificate-card-shell">
+                    <div class="certificate-inner-frame light-blue-pattern-border">
+                        <div class="mock-cert-body text-center">
+                            <span class="cert-top-lbl">Certificate of Membership</span>
+                            <p class="company-cert-name red-text">Al Jasub India Amara Association</p>
+                            <p class="cert-detail-p text-sm">Join in journey of building Gondal City As Java, South, India</p>
+                            <div class="blue-seal-wrapper">
+                                <i class="ri-medal-2-fill seal-badge-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Certificate Card 4 -->
+                <div class="certificate-card-shell">
+                    <div class="certificate-inner-frame ornamental-border">
+                        <div class="mock-cert-header">
+                            <div class="cert-logo-circle-placeholder"></div>
+                        </div>
+                        <div class="mock-cert-body">
+                            <h5>MEMBERSHIP CERTIFICATE</h5>
+                            <span class="cert-divider-txt">THIS IS TO CERTIFY THAT</span>
+                            <p class="company-cert-name">AJIN ENGINEERING AND TESTING CENTRE PVT LTD</p>
+                            <p class="cert-detail-p">is a member of Confederation of Indian Industry (CII) for the financial year 2024-25.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Navigation Arrow Right -->
+            <button class="slider-nav-arrow arrow-right" aria-label="Next Certificate">
+                <i class="ri-arrow-right-s-line"></i>
+            </button>
+        </div>
+
+        <!-- Pagination Controls Row -->
+        <div class="achievements-pagination-dots">
+            <span class="ach-dot active"></span>
+            <span class="ach-dot"></span>
+            <span class="ach-dot"></span>
+            <span class="ach-dot"></span>
+        </div>
+
+    </div>
+</section>
+
+<section class="compliance-services-section">
+    <div class="container">
+        
+        <div class="section-title-wrapper text-center">
+            <span class="micro-blue-tag"><i class="ri-checkbox-blank-circle-fill"></i> OUR SERVICES</span>
+            <h2 class="services-main-heading">Comprehensive <span class="blue-highlight">Regulatory & Compliance</span> Services</h2>
+            <p class="services-sub-heading">Certifications, approvals, testing, audits across India & global markets</p>
+        </div>
+
+        <div class="services-interactive-grid">
+            
+            <div class="service-flip-card">
+                <div class="card-inner-flipper">
+                    <div class="card-panel-front">
+                        <span class="status-ribbon-tag popular"><i class="ri-star-fill"></i> Popular</span>
+                        <div class="service-icon-box blue-theme">
+                            <i class="ri-file-shield-2-line"></i>
+                        </div>
+                        <h4>Indian Regulatory Certifications</h4>
+                        <span class="explore-btn-txt">Explore Services <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                    <div class="card-panel-back">
+                        <div class="back-header">
+                            <i class="ri-arrow-left-line back-return-arrow"></i>
+                            <h5>Indian Regulatory Certifications</h5>
+                            <p>End-to-end compliance services for BIS, QCO, EPR, and more.</p>
+                            <i class="ri-file-text-line back-watermark-icon"></i>
+                        </div>
+                        <div class="back-body">
+                            <span class="list-title-lbl">SERVICES INCLUDE:</span>
+                            <ul class="back-services-list">
+                                <li><i class="ri-checkbox-circle-line"></i> BIS Certification</li>
+                                <li><i class="ri-checkbox-circle-line"></i> QCO Compliance</li>
+                                <li><i class="ri-checkbox-circle-line"></i> WPC Approval</li>
+                            </ul>
+                            <a href="#" class="learn-more-back-btn">Learn More <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-flip-card">
+                <div class="card-inner-flipper">
+                    <div class="card-panel-front">
+                        <span class="status-ribbon-tag trending"><i class="ri-fire-fill"></i> Trending</span>
+                        <div class="service-icon-box green-theme">
+                            <i class="ri-global-line"></i>
+                        </div>
+                        <h4>Foreign Manufacturers Certification</h4>
+                        <span class="explore-btn-txt">Explore Services <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                    <div class="card-panel-back">
+                        <div class="back-header">
+                            <i class="ri-arrow-left-line back-return-arrow"></i>
+                            <h5>Foreign Manufacturers Certification</h5>
+                            <p>FMCS certification solutions for international factories.</p>
+                            <i class="ri-global-line back-watermark-icon"></i>
+                        </div>
+                        <div class="back-body">
+                            <span class="list-title-lbl">SERVICES INCLUDE:</span>
+                            <ul class="back-services-list">
+                                <li><i class="ri-checkbox-circle-line"></i> Factory Audit Support</li>
+                                <li><i class="ri-checkbox-circle-line"></i> Custom Clearances</li>
+                                <li><i class="ri-checkbox-circle-line"></i> ISI Mark Registration</li>
+                            </ul>
+                            <a href="#" class="learn-more-back-btn">Learn More <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-flip-card">
+                <div class="card-inner-flipper">
+                    <div class="card-panel-front">
+                        <span class="status-ribbon-tag popular"><i class="ri-star-fill"></i> Popular</span>
+                        <div class="service-icon-box yellow-theme">
+                            <i class="ri-flask-line"></i>
+                        </div>
+                        <h4>Laboratory Testing & Setup</h4>
+                        <span class="explore-btn-txt">Explore Services <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                    <div class="card-panel-back">
+                        <div class="back-header">
+                            <i class="ri-arrow-left-line back-return-arrow"></i>
+                            <h5>Laboratory Testing & Setup</h5>
+                            <p>Complete calibration, validation, and layout testing architecture plans.</p>
+                            <i class="ri-flask-line back-watermark-icon"></i>
+                        </div>
+                        <div class="back-body">
+                            <span class="list-title-lbl">SERVICES INCLUDE:</span>
+                            <ul class="back-services-list">
+                                <li><i class="ri-checkbox-circle-line"></i> Equipment Procurement</li>
+                                <li><i class="ri-checkbox-circle-line"></i> NABL Documentation</li>
+                                <li><i class="ri-checkbox-circle-line"></i> ISO 17025 Audits</li>
+                            </ul>
+                            <a href="#" class="learn-more-back-btn">Learn More <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-flip-card force-hover-state-draft">
+                <div class="card-inner-flipper">
+                    <div class="card-panel-front">
+                        <span class="status-ribbon-tag popular"><i class="ri-star-fill"></i> Popular</span>
+                        <div class="service-icon-box blue-theme">
+                            <i class="ri-file-shield-2-line"></i>
+                        </div>
+                        <h4>Indian Regulatory Certifications</h4>
+                        <span class="explore-btn-txt">Explore Services <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                    <div class="card-panel-back">
+                        <div class="back-header">
+                            <i class="ri-arrow-left-line back-return-arrow"></i>
+                            <h5>Indian Regulatory Certifications</h5>
+                            <p>End-to-end compliance services for BIS, QCO, EPR, and more.</p>
+                            <i class="ri-file-text-line back-watermark-icon"></i>
+                        </div>
+                        <div class="back-body">
+                            <span class="list-title-lbl">SERVICES INCLUDE:</span>
+                            <ul class="back-services-list">
+                                <li><i class="ri-checkbox-circle-line"></i> BIS Certification</li>
+                                <li><i class="ri-checkbox-circle-line"></i> QCO Compliance</li>
+                                <li><i class="ri-checkbox-circle-line"></i> WPC Approval</li>
+                            </ul>
+                            <a href="#" class="learn-more-back-btn">Learn More <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-flip-card">
+                <div class="card-inner-flipper">
+                    <div class="card-panel-front">
+                        <span class="status-ribbon-tag popular"><i class="ri-star-fill"></i> Popular</span>
+                        <div class="service-icon-box pink-theme">
+                            <i class="ri-team-line"></i>
+                        </div>
+                        <h4>EPR Waste Management</h4>
+                        <span class="explore-btn-txt">Explore Services <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                    <div class="card-panel-back">
+                        <div class="back-header">
+                            <i class="ri-arrow-left-line back-return-arrow"></i>
+                            <h5>EPR Waste Management</h5>
+                            <p>Environmental statutory tracking alignments for producers & importers.</p>
+                            <i class="ri-team-line back-watermark-icon"></i>
+                        </div>
+                        <div class="back-body">
+                            <span class="list-title-lbl">SERVICES INCLUDE:</span>
+                            <ul class="back-services-list">
+                                <li><i class="ri-checkbox-circle-line"></i> E-Waste Authorisation</li>
+                                <li><i class="ri-checkbox-circle-line"></i> Plastic Recycling Ties</li>
+                                <li><i class="ri-checkbox-circle-line"></i> Annual Return Filing</li>
+                            </ul>
+                            <a href="#" class="learn-more-back-btn">Learn More <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-flip-card">
+                <div class="card-inner-flipper">
+                    <div class="card-panel-front">
+                        <span class="status-ribbon-tag popular"><i class="ri-star-fill"></i> Popular</span>
+                        <div class="service-icon-box teal-theme">
+                            <i class="ri-task-line"></i>
+                        </div>
+                        <h4>Automotive & Component TAC</h4>
+                        <span class="explore-btn-txt">Explore Services <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                    <div class="card-panel-back">
+                        <div class="back-header">
+                            <i class="ri-arrow-left-line back-return-arrow"></i>
+                            <h5>Automotive & Component TAC</h5>
+                            <p>Type Approval Certificates conforming to central motor vehicle rules.</p>
+                            <i class="ri-task-line back-watermark-icon"></i>
+                        </div>
+                        <div class="back-body">
+                            <span class="list-title-lbl">SERVICES INCLUDE:</span>
+                            <ul class="back-services-list">
+                                <li><i class="ri-checkbox-circle-line"></i> COP Testing Support</li>
+                                <li><i class="ri-checkbox-circle-line"></i> ARAI/GSR Approvals</li>
+                                <li><i class="ri-checkbox-circle-line"></i> Component Labeling</li>
+                            </ul>
+                            <a href="#" class="learn-more-back-btn">Learn More <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-flip-card">
+                <div class="card-inner-flipper">
+                    <div class="card-panel-front">
+                        <span class="status-ribbon-tag popular"><i class="ri-star-fill"></i> Popular</span>
+                        <div class="service-icon-box orange-theme">
+                            <i class="ri-shield-flash-line"></i>
+                        </div>
+                        <h4>Telecommunication TEC & WPC</h4>
+                        <span class="explore-btn-txt">Explore Services <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                    <div class="card-panel-back">
+                        <div class="back-header">
+                            <i class="ri-arrow-left-line back-return-arrow"></i>
+                            <h5>Telecommunication TEC & WPC</h5>
+                            <p>Network connectivity validation protocols for wireless equipment imports.</p>
+                            <i class="ri-shield-flash-line back-watermark-icon"></i>
+                        </div>
+                        <div class="back-body">
+                            <span class="list-title-lbl">SERVICES INCLUDE:</span>
+                            <ul class="back-services-list">
+                                <li><i class="ri-checkbox-circle-line"></i> Equipment Type Approval</li>
+                                <li><i class="ri-checkbox-circle-line"></i> MTCTE Testing Rules</li>
+                                <li><i class="ri-checkbox-circle-line"></i> Frequency Allocation</li>
+                            </ul>
+                            <a href="#" class="learn-more-back-btn">Learn More <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-flip-card">
+                <div class="card-inner-flipper">
+                    <div class="card-panel-front">
+                        <span class="status-ribbon-tag popular"><i class="ri-star-fill"></i> Popular</span>
+                        <div class="service-icon-box dark-blue-theme">
+                            <i class="ri-bar-chart-box-line"></i>
+                        </div>
+                        <h4>Sustainabilty & Carbon Credits</h4>
+                        <span class="explore-btn-txt">Explore Services <i class="ri-arrow-right-line"></i></span>
+                    </div>
+                    <div class="card-panel-back">
+                        <div class="back-header">
+                            <i class="ri-arrow-left-line back-return-arrow"></i>
+                            <h5>Sustainabilty & Carbon Credits</h5>
+                            <p>Strategic modeling matching modern environmental eco marks criteria.</p>
+                            <i class="ri-bar-chart-box-line back-watermark-icon"></i>
+                        </div>
+                        <div class="back-body">
+                            <span class="list-title-lbl">SERVICES INCLUDE:</span>
+                            <ul class="back-services-list">
+                                <li><i class="ri-checkbox-circle-line"></i> BEE Star Star Labels</li>
+                                <li><i class="ri-checkbox-circle-line"></i> ESG Audit Frameworks</li>
+                                <li><i class="ri-checkbox-circle-line"></i> Green Mark Credentials</li>
+                            </ul>
+                            <a href="#" class="learn-more-back-btn">Learn More <i class="ri-arrow-right-line"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="services-footer-action-row text-center">
+            <button class="view-all-services-cta-btn">
+                <i class="ri-apps-2-line"></i> <span>View All Services</span> <i class="ri-arrow-right-line flex-arrow"></i>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<section class="industry-sectors-section">
+    <div class="container">
+        
+        <div class="sectors-header-row">
+            <div class="sectors-title-block">
+                <span class="micro-accent-tag"><span class="tag-horizontal-line"></span> OUR EXPERTISE</span>
+                <h2 class="sectors-main-heading">Industry expertise<br>across diverse sectors</h2>
+            </div>
+            <div class="sectors-desc-block">
+                <p>Delivering regulatory compliance, certifications, testing, and audit solutions for businesses across multiple industries.</p>
+                <button class="view-all-sectors-btn"><span>View All</span> <i class="ri-arrow-right-line"></i></button>
+            </div>
+        </div>
+
+        <div class="sectors-carousel-container">
+            <button class="carousel-nav-arrow arrow-left-trigger" aria-label="Previous Industry">
+                <i class="ri-arrow-left-line"></i>
+            </button>
+
+            <div class="sectors-cards-grid">
+                
+                <div class="sector-display-card">
+                    <div class="sector-image-frame">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=600&auto=format&fit=crop" alt="Electronics Sector" class="sector-bg-img">
+                        <div class="sector-title-bottom-panel dark-blue-tint">
+                            <h4>Electronics</h4>
+                            <p>BIS, TEC, EMI/EMC & product testing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sector-display-card">
+                    <div class="sector-image-frame">
+                        <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=600&auto=format&fit=crop" alt="Information Technology" class="sector-bg-img">
+                        <div class="sector-title-bottom-panel mid-blue-tint">
+                            <h4>Electronics</h4>
+                            <p>BIS, TEC, EMI/EMC & product testing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sector-display-card">
+                    <div class="sector-image-frame">
+                        <img src="https://images.unsplash.com/photo-1603201667141-5a2d4c673378?q=80&w=600&auto=format&fit=crop" alt="Telecommunications" class="sector-bg-img">
+                        <div class="sector-title-bottom-panel normal-blue-tint">
+                            <h4>Electronics</h4>
+                            <p>BIS, TEC, EMI/EMC & product testing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sector-display-card">
+                    <div class="sector-image-frame">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=600&auto=format&fit=crop" alt="Consulting & Audit" class="sector-bg-img">
+                        <div class="sector-title-bottom-panel bright-blue-tint">
+                            <h4>Electronics</h4>
+                            <p>BIS, TEC, EMI/EMC & product testing</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-nav-arrow arrow-right-trigger" aria-label="Next Industry">
+                <i class="ri-arrow-right-line"></i>
+            </button>
+        </div>
+
+    </div>
+
+    <div class="solid-counters-strip-bar">
+        <div class="container">
+            <div class="counters-flex-matrix">
+                
+                <div class="matrix-counter-item">
+                    <span class="counter-live-number" data-target="1442">0</span>
+                    <h5>Years Of Experience</h5>
+                    <p>Our mission is to empowers businesses off our all size too thrive in an businesses ever changing marketplaces.</p>
+                </div>
+
+                <div class="matrix-counter-item">
+                    <span class="counter-live-number" data-target="152">0</span>
+                    <h5>Project Completed</h5>
+                    <p>Our mission is to empowers businesses off our all size too thrive in an businesses ever changing marketplaces.</p>
+                </div>
+
+                <div class="matrix-counter-item">
+                    <span class="counter-live-number" data-target="203">0</span>
+                    <h5>Skilled Tradespeople</h5>
+                    <p>Our mission is to empowers businesses off our all size too thrive in an businesses ever changing marketplaces.</p>
+                </div>
+
+                <div class="matrix-counter-item">
+                    <span class="counter-live-number" data-target="254">0</span>
+                    <h5>Client Satisfaction</h5>
+                    <p>Our mission is to empowers businesses off our all size too thrive in an businesses ever changing marketplaces.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- DYNAMIC PODCAST / YOUTUBE VIDEO PLATFORM INTEGRATION -->
+<section class="podcast-video-section">
+    <div class="container">
+        
+        <!-- HEADER SEGMENT -->
+        <div class="podcast-header-block">
+            <span class="podcast-badge-lbl"><i class="ri-broadcast-line"></i> LATEST EPISODE</span>
+            <div class="podcast-title-wrapper">
+                <h2 class="podcast-main-heading">Compliance <span class="blue-glow-txt">Insights</span> Podcast</h2>
+                <!-- CSS Soundwave Animation Effect Markup -->
+                <div class="live-soundwave-bars">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+            <p class="podcast-sub-desc">Deep dives into technical regulation, market entry strategies, and the future of global standards in India.</p>
+        </div>
+
+        <!-- TWO COLUMN INTERACTIVE PLATFORM GRID -->
+        <div class="podcast-media-layout-grid">
+            
+            <!-- LEFT MODULE: EXTENDED SYSTEM VIDEO PLAYER INTERFACE -->
+            <div class="media-viewport-player-card">
+                <div class="player-video-frame-container">
+                    <!-- Standard placeholder image - can embed an actual iFrame with custom UI layers overlay inside production -->
+                    <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?q=80&w=800&auto=format&fit=crop" alt="Featured Podcast Episode Video Thumbnail" class="player-bg-thumb-img">
+                    <div class="player-overlay-shadow-shield"></div>
+
+                    <!-- Top Context Labels Overlay -->
+                    <div class="player-top-actions-row">
+                        <span class="now-playing-pill"><i class="ri-pulse-fill"></i> Now Playing</span>
+                        <button class="player-expand-btn-icon" aria-label="Maximize Layer"><i class="ri-expand-diagonal-s-line"></i></button>
+                    </div>
+
+                    <!-- Central Main Content Titles Overlay -->
+                    <div class="player-meta-content-inside-box">
+                        <span class="episode-index-lbl">EP 042 • 28 MINS</span>
+                        <h3 class="episode-title-heading">The Future of EPR & Circular Economy</h3>
+                        <p class="episode-brief-synopsis">Analyzing the new plastic waste management protocols for enterprises in India.</p>
+                        
+                        <!-- Actions Controls row inside video bounds -->
+                        <div class="player-inner-actions-group">
+                            <button class="btn-video-watch-cta"><i class="ri-play-fill"></i> <span>Watch Episode</span></button>
+                            <button class="btn-bookmark-toggle-icon" aria-label="Save for Later"><i class="ri-bookmark-line"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Standard Player Status Navigation Progress Timelines Bar Module -->
+                    <div class="player-timeline-progress-controls-wrapper">
+                        <span class="time-stamp-current">06:24</span>
+                        <div class="progress-timeline-bar-rail">
+                            <div class="progress-fill-active-line" style="width: 25%;"></div>
+                            <span class="progress-scrub-handle-dot" style="left: 25%;"></span>
+                        </div>
+                        <span class="time-stamp-total">28:00</span>
+                    </div>
+                </div>
+
+                <!-- EXTERNAL COMPONENT BOTTOM MEDIA SYSTEM BAR CONTROLS -->
+                <div class="player-footer-system-controls-bar">
+                    <div class="audio-volume-control-cluster">
+                        <button class="vol-btn-icon" aria-label="Mute Audio"><i class="ri-volume-up-line"></i></button>
+                        <div class="vol-slider-rail"><div class="vol-fill-line" style="width: 60%;"></div></div>
+                    </div>
+
+                    <div class="central-core-playback-toggles-cluster">
+                        <button class="skip-time-back-btn" aria-label="Rewind 10 Seconds"><i class="ri-history-10-line"></i></button>
+                        <button class="master-play-pause-toggle-center-btn" aria-label="Play Action Trigger"><i class="ri-play-circle-fill"></i></button>
+                        <button class="skip-time-forward-btn" aria-label="Forward 10 Seconds"><i class="ri-forward-10-line"></i></button>
+                    </div>
+
+                    <div class="right-playback-options-cluster">
+                        <span class="speed-indicator-badge">1x</span>
+                        <button class="player-setting-gear-btn" aria-label="Settings Configuration"><i class="ri-settings-3-line"></i></button>
+                        <button class="player-fullscreen-btn" aria-label="Fullscreen Viewport Toggle"><i class="ri-fullscreen-line"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT MODULE: DATA-FETCHED SCROLLABLE EPISODES PLAYLIST -->
+            <div class="media-playlist-wrapper">
+                <div class="playlist-heading-row">
+                    <h3>EPISODES</h3>
+                    <a href="#" class="view-all-playlist-link">View all <i class="ri-arrow-right-line"></i></a>
+                </div>
+
+                <!-- Dynamic Playlist Content Target List -->
+                <div class="scrollable-playlist-items-box">
+                    
+                    <!-- Playlist Node item 1 (Active Mode Matching UI Image) -->
+                    <div class="playlist-item-card active-track-selected">
+                        <div class="item-img-thumb-frame">
+                            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?q=80&w=200&auto=format&fit=crop" alt="Episode 42 Thumb">
+                            <button class="item-play-overlay-trigger-btn" aria-label="Play Track Node"><i class="ri-play-fill"></i></button>
+                        </div>
+                        <div class="item-text-info">
+                            <span class="item-meta-lbl">EP 042 • 28 MINS</span>
+                            <h4>The Future of EPR & Circular Economy</h4>
+                        </div>
+                        <div class="item-duration-actions-end">
+                            <span class="track-duration-stamp">28:00</span>
+                            <button class="track-options-btn" aria-label="More Actions"><i class="ri-more-2-fill"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Playlist Node item 2 -->
+                    <div class="playlist-item-card">
+                        <div class="item-img-thumb-frame">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=200&auto=format&fit=crop" alt="Episode 41 Thumb">
+                            <button class="item-play-overlay-trigger-btn" aria-label="Play Track Node"><i class="ri-play-fill"></i></button>
+                        </div>
+                        <div class="item-text-info">
+                            <span class="item-meta-lbl">EP 041 • 34 MINS</span>
+                            <h4>Wireless Tech & WPC Licensing</h4>
+                        </div>
+                        <div class="item-duration-actions-end">
+                            <span class="track-duration-stamp">34:00</span>
+                            <button class="track-options-btn" aria-label="More Actions"><i class="ri-more-2-fill"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Playlist Node item 3 -->
+                    <div class="playlist-item-card">
+                        <div class="item-img-thumb-frame">
+                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=200&auto=format&fit=crop" alt="Episode 40 Thumb">
+                            <button class="item-play-overlay-trigger-btn" aria-label="Play Track Node"><i class="ri-play-fill"></i></button>
+                        </div>
+                        <div class="item-text-info">
+                            <span class="item-meta-lbl">EP 040 • 22 MINS</span>
+                            <h4>Standardization in Global Markets</h4>
+                        </div>
+                        <div class="item-duration-actions-end">
+                            <span class="track-duration-stamp">22:00</span>
+                            <button class="track-options-btn" aria-label="More Actions"><i class="ri-more-2-fill"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Playlist Node item 4 -->
+                    <div class="playlist-item-card">
+                        <div class="item-img-thumb-frame">
+                            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=200&auto=format&fit=crop" alt="Episode 39 Thumb">
+                            <button class="item-play-overlay-trigger-btn" aria-label="Play Track Node"><i class="ri-play-fill"></i></button>
+                        </div>
+                        <div class="item-text-info">
+                            <span class="item-meta-lbl">EP 039 • 31 MINS</span>
+                            <h4>Legal Updates for Compliance Leaders</h4>
+                        </div>
+                        <div class="item-duration-actions-end">
+                            <span class="track-duration-stamp">31:00</span>
+                            <button class="track-options-btn" aria-label="More Actions"><i class="ri-more-2-fill"></i></button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- LOWER SUB-BAR ACTION FOOTER MODULE -->
+        <div class="podcast-footer-subscription-alert-bar">
+            <div class="alert-left-side-identity">
+                <div class="bell-ringing-icon-box">
+                    <i class="ri-mic-fill"></i>
+                </div>
+                <div class="identity-text-wrapper">
+                    <h4>New episodes every week</h4>
+                    <p>Stay updated with the latest insights and regulatory updates.</p>
+                </div>
+            </div>
+            <div class="alert-right-side-actions">
+                <button class="podcast-subscribe-now-btn">Subscribe Now</button>
+                <button class="alert-notification-bell-btn-icon" aria-label="Toggle Bell Channel Alerts"><i class="ri-notification-line"></i></button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="resources-updates-section">
+    <div class="container">
+        
+        <div class="section-title-wrapper text-center">
+            <span class="micro-blue-tag"><span class="tag-horizontal-line"></span> RESOURCES & UPDATES</span>
+            <h2 class="services-main-heading">Stay Ahead with the Latest Regulatory Updates</h2>
+            <p class="services-sub-heading">Actionable insights, industry updates, and compliance changes that impact your business.</p>
+        </div>
+
+        <div class="topics-filter-bar">
+            <span class="trending-label">Trending Topics:</span>
+            <div class="filter-pills-row">
+                <button class="topic-pill active-pill"><i class="ri-checkbox-circle-line"></i> BIS Updates</button>
+                <button class="topic-pill"><i class="ri-link"></i> CDSCO</button>
+                <button class="topic-pill"><i class="ri-rfid-line"></i> WPC</button>
+                <button class="topic-pill"><i class="ri-cellphone-line"></i> TEC</button>
+                <button class="topic-pill"><i class="ri-flashlight-line"></i> EMI/EMC</button>
+                <button class="topic-pill"><i class="ri-global-line"></i> ISO Standards</button>
+            </div>
+            <div class="all-topics-dropdown-wrapper">
+                <button class="all-topics-btn">All Topics <i class="ri-arrow-down-s-line"></i></button>
+            </div>
+        </div>
+
+        <div class="swipe-stack-outer-frame">
+            <div class="cards-stack-deck" id="swipeStackDeck">
+                
+                <div class="stack-card-node active-front" style="--card-index: 0;">
+                    <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?q=80&w=1000&auto=format&fit=crop" alt="New BIS QCO Amendments 2024" class="stack-card-bg">
+                    <div class="stack-card-gradient-overlay"></div>
+                    <div class="stack-card-content">
+                        <span class="featured-update-badge">FEATURED UPDATE</span>
+                        <h3 class="stack-card-title">New BIS QCO Amendments 2024</h3>
+                        <p class="stack-card-desc">Key changes in scope, documentation requirements, and timelines for effective compliance.</p>
+                        <div class="stack-card-meta-row">
+                            <span class="meta-item"><i class="ri-calendar-line"></i> May 28, 2024</span>
+                            <span class="meta-item"><i class="ri-time-line"></i> 5 min read</span>
+                        </div>
+                    </div>
+                    <button class="stack-action-swipe-btn" aria-label="Next Slide"><i class="ri-arrow-right-line"></i></button>
+                </div>
+
+                <div class="stack-card-node" style="--card-index: 1;">
+                    <img src="https://images.unsplash.com/photo-1566552881560-0be862a7c445?q=80&w=1000&auto=format&fit=crop" alt="CDSCO Portal Upgrades" class="stack-card-bg">
+                    <div class="stack-card-gradient-overlay"></div>
+                    <div class="stack-card-content">
+                        <span class="featured-update-badge">FEATURED UPDATE</span>
+                        <h3 class="stack-card-title">CDSCO Portal Electronic Upgrades 2024</h3>
+                        <p class="stack-card-desc">Streamlining application queues and compliance tracking interfaces across drug regulatory protocols.</p>
+                        <div class="stack-card-meta-row">
+                            <span class="meta-item"><i class="ri-calendar-line"></i> Jun 12, 2024</span>
+                            <span class="meta-item"><i class="ri-time-line"></i> 4 min read</span>
+                        </div>
+                    </div>
+                    <button class="stack-action-swipe-btn" aria-label="Next Slide"><i class="ri-arrow-right-line"></i></button>
+                </div>
+
+                <div class="stack-card-node" style="--card-index: 2;">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1000&auto=format&fit=crop" alt="WPC Frequency Reallocations" class="stack-card-bg">
+                    <div class="stack-card-gradient-overlay"></div>
+                    <div class="stack-card-content">
+                        <span class="featured-update-badge">FEATURED UPDATE</span>
+                        <h3 class="stack-card-title">WPC Wireless Equipment Frequency Reallocations</h3>
+                        <p class="stack-card-desc">New guideline mandates governing low-power short-range communication devices import regulations.</p>
+                        <div class="stack-card-meta-row">
+                            <span class="meta-item"><i class="ri-calendar-line"></i> Jul 04, 2024</span>
+                            <span class="meta-item"><i class="ri-time-line"></i> 7 min read</span>
+                        </div>
+                    </div>
+                    <button class="stack-action-swipe-btn" aria-label="Next Slide"><i class="ri-arrow-right-line"></i></button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ESTEEMED CLIENTS & SOCIAL PROOF SECTIONS (AS IT IS) -->
+<section class="social-proof-section">
+    <div class="container">
+        
+        <!-- TOP CARD BLOCK: CLIENTS LIST -->
+        <div class="clients-card-container">
+            <div class="section-title-wrapper text-center">
+                <div class="tagline-container">
+                    <span class="tagline-side-line"></span>
+                    <span class="section-tag-text">TRUSTED BY LEADING ORGANIZATIONS</span>
+                    <span class="tagline-side-line"></span>
+                </div>
+                <h2 class="esteemed-heading">Our <span class="accent-blue-text">Esteemed</span> Clients</h2>
+            </div>
+
+            <!-- Exact 6-Column Responsive Logo Box Row -->
+            <div class="brand-logos-row">
+                <!-- Samsung Card -->
+                <div class="logo-box-item">
+                    <svg class="brand-svg" viewBox="0 0 100 24" fill="#0A47A3"><path d="M11.6 15.6c0 1.2-1 2-2.5 2H4.4v-3.7h4.6c1.4 0 2.6.7 2.6 1.7zm-2.5-5.2H4.4v3h4.6c1.3 0 2.3-.6 2.3-1.5s-1-1.5-2.2-1.5zM17.4 6H2.2A11.7 11.7 0 0 0 14 18h15.3A11.7 11.7 0 0 0 17.4 6z"/></svg>
+                </div>
+                <!-- Vivo Card -->
+                <div class="logo-box-item">
+                    <svg class="brand-svg" viewBox="0 0 100 24" fill="#0052FF"><path d="M10 6.5L6.5 16.2 3 6.5H0l5 13.3h3L13 6.5h-3zm11.2 0H18v13.3h3.2V6.5zm8.4 4.5c0-3-2.2-4.5-5-4.5s-5 1.5-5 4.5v4.3c0 3 2.2 4.5 5 4.5s5-1.5 5-4.5v-4.3zm-3.2 4.5c0 1.3-.8 2-1.8 2s-1.8-.7-1.8-2v-4.5c0-1.3.8-2 1.8-2s1.8.7 1.8 2v4.5z"/></svg>
+                </div>
+                <!-- LG Card -->
+                <div class="logo-box-item">
+                    <div class="lg-flex-wrapper">
+                        <svg class="lg-logo-icon" viewBox="0 0 24 24" fill="#A50034"><circle cx="12" cy="12" r="11"/><path fill="#FFF" d="M12 5a7 7 0 0 0-7 7v1a7 7 0 0 0 11.3 5.5l-1-1.3A5.3 5.3 0 0 1 6.7 13V12a5.3 5.3 0 0 1 8.3-4.4l1-1.3A7 7 0 0 0 12 5zm3.5 6.2h-3.2V9.5h-1.5v4.7h4.7v-3z"/></svg>
+                        <span class="lg-text-font">LG</span>
+                    </div>
+                </div>
+                <!-- Haier Card -->
+                <div class="logo-box-item">
+                    <span class="haier-text-font">Haier</span>
+                </div>
+                <!-- Lava Card -->
+                <div class="logo-box-item">
+                    <span class="lava-text-font">LAVA</span>
+                </div>
+                <!-- Godrej Card -->
+                <div class="logo-box-item">
+                    <span class="godrej-text-font">godrej</span>
+                </div>
+            </div>
+
+            <!-- Pagination Dots Track -->
+            <!-- <div class="slider-dots-row">
+                <span class="p-dot active"></span>
+                <span class="p-dot"></span>
+                <span class="p-dot"></span>
+                <span class="p-dot"></span>
+                <span class="p-dot"></span>
+                <span class="p-dot"></span>
+                <span class="p-dot"></span>
+            </div> -->
+
+            <p class="partnering-subtext">Partnering with industry leaders across technology, manufacturing, and more.</p>
+        </div>
+
+        <!-- BOTTOM CARD BLOCK: GOOGLE REVIEW TESTIMONIAL FRAME -->
+        <div class="social-testimonial-container">
+            <div class="testimonial-grid-layout">
+                
+                <!-- Google Score (Left Box Segment) -->
+                <div class="google-score-panel">
+                    <div class="g-colored-logo-box">
+                        <!-- Custom styled crisp vector mapping geometric standard metrics -->
+                        <svg viewBox="0 0 24 24" width="36" height="36">
+                            <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                            <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                            <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+                            <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.53 6.14-4.53z"/>
+                        </svg>
+                    </div>
+                    <span class="g-rating-label">Google Rating</span>
+                    <h3 class="g-rating-number">4.8</h3>
+                    <div class="g-stars-row">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                    <span class="g-reviews-count">Based on 120+ reviews</span>
+                </div>
+
+                <!-- Text Testimonial Content (Center Box Segment) -->
+                <div class="testimonial-body-panel">
+                    <div class="blue-quote-mark"><i class="ri-double-quotes-l"></i></div>
+                    <blockquote class="testimonial-quote-text">
+                        Aleph India has been instrumental in helping us navigate complex compliance requirements with ease. Their team is knowledgeable, responsive, and reliable.
+                    </blockquote>
+                    <div class="testimonial-footer-row">
+                        <div class="reviewer-info-meta">
+                            <h4 class="reviewer-title-name">Rohit Mehta</h4>
+                            <p class="reviewer-subtitle-desc">Quality Manager, TechNova Solutions</p>
+                        </div>
+                        <div class="mini-slide-indicators">
+                            <span class="m-dot active"></span>
+                            <span class="m-dot"></span>
+                            <span class="m-dot"></span>
+                            <span class="m-dot"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bureau Badge / Certification Source (Right Box Segment) -->
+                <div class="testimonial-source-panel">
+                    <div class="bis-regulatory-seal-icon">
+                        <div class="seal-inner-emblem">
+                            <i class="ri-shield-star-line"></i>
+                            <span class="seal-acronym">BIS</span>
+                        </div>
+                    </div>
+                    <div class="source-meta-block">
+                        <span class="source-title-lbl">Source</span>
+                        <p class="source-desc-txt">Google Reviews</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- REQUEST EXPERT CONSULTATION EXTENDED SECTION -->
+<section class="request-consultation-section">
+    <div class="container">
+        <div class="consultation-split-grid">
+            
+            <!-- LEFT MODULE: THE MULTI-ROW FORM ENTRY SYSTEM -->
+            <div class="consultation-form-card">
+                <h2 class="form-main-heading">Request Expert Consultation</h2>
+                <p class="form-sub-desc">Share your requirements and our compliance experts will get back to you.</p>
+                
+                <form action="#" method="POST" onsubmit="event.preventDefault();">
+                    
+                    <!-- Row 1: Name and Company -->
+                    <div class="form-double-input-row">
+                        <div class="input-field-group">
+                            <label class="form-field-label">Full Name <span class="required-star">*</span></label>
+                            <div class="input-icon-wrapper">
+                                <i class="ri-user-3-line"></i>
+                                <input type="text" class="form-control-node" placeholder="Enter your full name" required>
+                            </div>
+                        </div>
+                        <div class="input-field-group">
+                            <label class="form-field-label">Company Name <span class="required-star">*</span></label>
+                            <div class="input-icon-wrapper">
+                                <i class="ri-building-line"></i>
+                                <input type="text" class="form-control-node" placeholder="Enter your company name" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Mobile and Email -->
+                    <div class="form-double-input-row">
+                        <div class="input-field-group">
+                            <label class="form-field-label">Mobile (+91) <span class="required-star">*</span></label>
+                            <div class="input-icon-wrapper">
+                                <i class="ri-phone-line"></i>
+                                <input type="tel" class="form-control-node" placeholder="Enter mobile number" required>
+                            </div>
+                        </div>
+                        <div class="input-field-group">
+                            <label class="form-field-label">Email Address <span class="required-star">*</span></label>
+                            <div class="input-icon-wrapper">
+                                <i class="ri-mail-line"></i>
+                                <input type="email" class="form-control-node" placeholder="Enter email address" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Dropdown Selector Link -->
+                    <div class="input-field-group full-width-row">
+                        <label class="form-field-label">Service: BIS / QCO / EPR / WPC / TEC / Testing / Audit / Other <span class="required-star">*</span></label>
+                        <div class="input-icon-wrapper">
+                            <i class="ri-apps-2-line"></i>
+                            <select class="form-control-node select-arrow-override" required>
+                                <option value="" disabled selected>Select the service you need</option>
+                                <option value="bis">BIS Certification</option>
+                                <option value="qco">QCO Compliance</option>
+                                <option value="epr">EPR Waste Management</option>
+                                <option value="wpc">WPC Wireless Approval</option>
+                                <option value="tec">TEC Licensing</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Row 4: Detailed Text Area Summary -->
+                    <div class="input-field-group full-width-row">
+                        <label class="form-field-label">Tell us more about your requirement <span class="required-star">*</span></label>
+                        <div class="textarea-container-box">
+                            <i class="ri-pencil-line textarea-icon-hook"></i>
+                            <textarea class="form-control-node textarea-node" placeholder="Provide details about your requirement..." maxlength="1000" required id="formTextareaField"></textarea>
+                            <span class="textarea-counter-lbl" id="textareaCounter">0 / 1000</span>
+                        </div>
+                    </div>
+
+                    <!-- Submit trigger row - Upload block dropped as requested -->
+                    <div class="form-submit-actions-row">
+                        <button type="submit" class="btn-golden-submit-cta">
+                            <i class="ri-calendar-check-line"></i> <span>Get Free Expert Advice</span>
+                        </button>
+                        <p class="form-security-assurance-txt">
+                            <i class="ri-lock-line"></i> No obligations. 100% confidential.
+                        </p>
+                    </div>
+
+                </form>
+
+                <!-- Bottom Floating Green WhatsApp Info Banner -->
+                <div class="whatsapp-alert-floating-banner">
+                    <div class="wa-icon-circle">
+                        <i class="ri-whatsapp-line"></i>
+                    </div>
+                    <div class="wa-banner-text">
+                        <p class="wa-headline">After you submit, we'll thank you, share next steps and connect on WhatsApp.</p>
+                        <p class="wa-sub-brief">You can expect a response within 24 hours.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT MODULE: VALUE PROPOSITION PROOF BAR -->
+            <!-- Response Stat Card dropped cleanly from underneath the column items -->
+            <div class="why-contact-blue-sidebar-card">
+                <h3 class="sidebar-main-title">Why Contact Aleph?</h3>
+                <div class="sidebar-accent-gold-line"></div>
+                
+                <div class="value-proposition-vertical-list">
+                    <!-- Proposition Item 1 -->
+                    <div class="value-prop-item-node">
+                        <div class="prop-icon-outer-ring">
+                            <i class="ri-shield-user-line"></i>
+                        </div>
+                        <div class="prop-text-block">
+                            <h4>Expert Regulatory Guidance</h4>
+                            <p>Advice from compliance professionals with deep industry knowledge.</p>
+                        </div>
+                    </div>
+
+                    <!-- Proposition Item 2 -->
+                    <div class="value-prop-item-node">
+                        <div class="prop-icon-outer-ring">
+                            <i class="ri-flashlight-line"></i>
+                        </div>
+                        <div class="prop-text-block">
+                            <h4>Faster Compliance Assistance</h4>
+                            <p>Streamlined processes to help you achieve compliance quickly.</p>
+                        </div>
+                    </div>
+
+                    <!-- Proposition Item 3 -->
+                    <div class="value-prop-item-node">
+                        <div class="prop-icon-outer-ring">
+                            <i class="ri-user-shared-line"></i>
+                        </div>
+                        <div class="prop-text-block">
+                            <h4>Dedicated Relationship Manager</h4>
+                            <p>One point of contact for all your compliance needs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Proposition Item 4 -->
+                    <div class="value-prop-item-node">
+                        <div class="prop-icon-outer-ring">
+                            <i class="ri-global-line"></i>
+                        </div>
+                        <div class="prop-text-block">
+                            <h4>Multi-country Compliance Support</h4>
+                            <p>End-to-end support across India and global markets.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- DITTO-COPY SITE FOOTER MODULE -->
+<footer class="main-site-footer">
+    <div class="container">
+        
+        <!-- TOP REGION: 5-COLUMN MAIN DESKTOP FOOTER GRID -->
+        <div class="footer-primary-grid">
+            
+            <!-- Column 1: Brand Profile & Newsletter Box -->
+            <div class="footer-column brand-info-col">
+                <div class="footer-logo-area">
+                    <img class="footer-logo-img" src="https://alephindia.in/images/logo_new.webp" alt="Aleph India Logo">
+                    <!-- <div class="footer-logo-text">
+                        <span class="f-brand-name">Aleph INDIA<sup>®</sup></span>
+                        <span class="f-brand-sub">Your Regulatory Partner</span>
+                    </div> -->
+                </div>
+                <p class="footer-brand-brief">Delivering regulatory compliance, certification, testing, and audit solutions for businesses across multiple industries.</p>
+                
+                <!-- Embedded Compact Newsletter Widget -->
+                <div class="footer-newsletter-card">
+                    <div class="newsletter-header-row">
+                        <div class="newsletter-icon-circle"><i class="ri-send-plane-fill"></i></div>
+                        <div class="newsletter-titles">
+                            <h5>Stay Updated with Insights</h5>
+                            <p>Subscribe to our newsletter for the latest updates, industry news and resources.</p>
+                        </div>
+                    </div>
+                    <form class="newsletter-form-inline" onsubmit="event.preventDefault();">
+                        <input type="email" class="newsletter-input-node" placeholder="Enter your email address" required>
+                        <button type="submit" class="newsletter-submit-btn" aria-label="Subscribe"><i class="ri-arrow-right-line"></i></button>
+                    </form>
+                </div>
+
+                <!-- Certification Compliance Badges & QR Row -->
+                <div class="footer-compliance-badges-group">
+                    <div class="iso-badge blue-iso">
+                        <span class="iso-lbl">ISO 9001</span>
+                        <span class="cert-authority">INTERCERT</span>
+                    </div>
+                    <div class="iso-badge gold-iso">
+                        <span class="iso-lbl">ISO 27001</span>
+                        <span class="cert-authority">INTERCERT</span>
+                    </div>
+                    <div class="dnb-click-here-badge">
+                        <span class="dnb-text">DUN & BRADSTREET</span>
+                        <span class="click-action-lbl">Click Here</span>
+                    </div>
+                    <div class="footer-qr-code-placeholder">
+                        <!-- Simulated precise architectural design vector of your official QR target link asset -->
+                        <i class="ri-qr-code-line"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links List -->
+            <div class="footer-column links-navigation-col">
+                <div class="column-header-block">
+                    <div class="col-icon-box"><i class="ri-link"></i></div>
+                    <h4>Quick Links</h4>
+                </div>
+                <ul class="footer-nav-menu-list">
+                    <li><a href="#"><span>About Us</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Clients</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Knowledge Box</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Contact Us</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Site Map</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Services List -->
+            <div class="footer-column links-navigation-col">
+                <div class="column-header-block">
+                    <div class="col-icon-box"><i class="ri-apps-2-line"></i></div>
+                    <h4>Services</h4>
+                </div>
+                <ul class="footer-nav-menu-list">
+                    <li><a href="#"><span>Product Testing</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Certification Services</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Audit & Inspection</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Regulatory Compliance</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Training & Workshops</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Sustainability Services</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>Custom Solutions</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                    <li><a href="#"><span>International Approvals</span> <i class="ri-arrow-right-s-line"></i></a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: International Offices List -->
+            <div class="footer-column office-locations-col">
+                <div class="column-header-block">
+                    <div class="col-icon-box"><i class="ri-map-pin-line"></i></div>
+                    <h4>Our Offices</h4>
+                </div>
+                <span class="office-category-subtitle">International Approvals</span>
+                <ul class="footer-text-locations-list">
+                    <li>India</li>
+                    <li>USA</li>
+                    <li>Germany</li>
+                    <li>UAE</li>
+                    <li>China</li>
+                    <li>Japan</li>
+                    <li>Singapore</li>
+                    <li>Australia</li>
+                </ul>
+                <a href="#" class="view-all-countries-link">View All Countries</a>
+            </div>
+
+            <!-- Column 5: Direct Structural Contact Contact Modalities -->
+            <div class="footer-column direct-contact-col">
+                
+                <!-- Contact Block: Phones -->
+                <div class="contact-sub-block">
+                    <div class="column-header-block">
+                        <div class="col-icon-box"><i class="ri-phone-line"></i></div>
+                        <h4>Call Us On</h4>
+                    </div>
+                    <p class="contact-data-line">Sales: +91 7672005050</p>
+                    <p class="contact-data-line">Reception: +91-11-45214546</p>
+                    <p class="contact-data-line">USA Phone No.: +1(337)595-5127</p>
+                </div>
+
+                <!-- Contact Block: Emails -->
+                <div class="contact-sub-block">
+                    <div class="column-header-block">
+                        <div class="col-icon-box"><i class="ri-mail-line"></i></div>
+                        <h4>E-mail Us On</h4>
+                    </div>
+                    <a href="mailto:contact@alephindia.com" class="contact-data-link">contact@alephindia.com</a>
+                </div>
+
+                <!-- Contact Block: Operational Hours -->
+                <div class="contact-sub-block">
+                    <div class="column-header-block">
+                        <div class="col-icon-box"><i class="ri-time-line"></i></div>
+                        <h4>Timings</h4>
+                    </div>
+                    <p class="contact-data-line">9 am to 6 pm</p>
+                    <p class="contact-data-line muted-day-lbl">(Monday to Friday)</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- MIDDLE REGION: THREE-COLUMN METRIC STRIP BAR -->
+        <div class="footer-trust-metrics-strip-card">
+            <div class="metrics-flex-layout">
+                <div class="metric-info-tile">
+                    <div class="tile-icon-circle"><i class="ri-shield-check-line"></i></div>
+                    <div class="tile-text">
+                        <h5>We Respect Your Trust</h5>
+                        <p>Your information is safe and secure with us.</p>
+                    </div>
+                </div>
+                <div class="metric-info-tile">
+                    <div class="tile-icon-circle"><i class="ri-flashlight-line"></i></div>
+                    <div class="tile-text">
+                        <h5>Quick & Reliable</h5>
+                        <p>We typically respond within 24 hours.</p>
+                    </div>
+                </div>
+                <div class="metric-info-tile">
+                    <div class="tile-icon-circle"><i class="ri-customer-service-2-line"></i></div>
+                    <div class="tile-text">
+                        <h5>Human Support</h5>
+                        <p>Talk to real experts who care.</p>
+                    </div>
+                </div>
+                
+                <!-- Social Media Channel Anchors -->
+                <div class="footer-social-channels-cluster">
+                    <span class="follow-label-text">Follow & Subscribe:</span>
+                    <div class="social-circle-links-row">
+                        <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="ri-twitter-x-fill"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="ri-youtube-fill"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- BOTTOM REGION: LEGAL RIGHTS SUB-BAR AND DISCLOSURES -->
+        <div class="footer-bottom-copyright-bar">
+            <p class="copyright-legal-text">© Aleph INDIA<sup>®</sup> 2016 - 2024 | All Rights Reserved.</p>
+            <div class="footer-legal-links-menu">
+                <a href="#">Privacy Policy</a>
+                <span class="inline-menu-divider">|</span>
+                <a href="#">Terms & Conditions</a>
+                <span class="inline-menu-divider">|</span>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+    <!-- Link External JS Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
